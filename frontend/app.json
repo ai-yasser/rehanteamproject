@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "SafeGuard",
+    "slug": "rehanteamproject",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#071324"
+    },
+    "android": {
+      "package": "com.safeguard.womenssafety",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1F3A"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "FOREGROUND_SERVICE",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "CALL_PHONE",
+        "SEND_SMS",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "SafeGuard needs location access to broadcast live coordinates during SOS emergencies."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "SafeGuard needs photo access to attach evidence to hazard incident reports.",
+          "cameraPermission": "SafeGuard needs camera access to capture hazard incident evidence."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Allow SafeGuard to unlock your safety profile using biometrics."
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}
