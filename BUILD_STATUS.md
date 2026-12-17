@@ -82,6 +82,7 @@
 | Web Admin Browser E2E | `http://localhost:5173/` (Single Passcode + 2FA QR + Map) | **PASS** (`0` HTTP errors) |
 | Live Android Emulator (`Pixel_8_API_34`) | Expo Go + Standalone Release `.apk` (`com.safeguard.womenssafety` -> live Render + Atlas `Cluster0`) | **PASS** (Onboarding, Auth, SOS Sonar, Helplines verified) |
 | Presentation & Defense PDF | `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf` | **PASS** (8 pages, `233 KB`) |
+| Comprehensive 80-Page FYP Monograph | `docs/SafeGuard_FYP_Comprehensive_Monograph_Book.pdf` | **PASS** (80 pages A4, `3.9 MB`, solo attribution verified) |
 
 ---
 
@@ -95,8 +96,9 @@
 | **Web Admin Console (Cloudflare Pages)** | `https://rehanteamproject.pages.dev` | **Live** (`HTTP/2 200` on Cloudflare CDN) |
 | **Cloudinary Media Storage** | Configured on Render (`CLOUDINARY_*` env vars) | **Active** |
 | **Expo EAS Android Build** | [Build `be1b332f-7dad-49b1-81ac-9620982c307d`](https://expo.dev/accounts/muhammadyass3rs-expo/projects/rehanteamproject/builds/be1b332f-7dad-49b1-81ac-9620982c307d) | **FINISHED** (Signed standalone `.apk`) |
-| **GitHub Release `v1.0.0` (Handover)** | `https://github.com/ai-yasser/rehanteamproject/releases/tag/v1.0.0` | **Published** (`.apk` + `.pdf` attached) |
+| **GitHub Release `v1.0.0` (Handover)** | `https://github.com/ai-yasser/rehanteamproject/releases/tag/v1.0.0` | **Published** (`.apk` + Defense `.pdf` + 80-page Monograph `.pdf`) |
 
 ### Handover Artifacts
 - **Standalone Android APK (`73.6 MB`)**: [Download `SafeGuard-rehanteamproject-v1.0.0.apk`](https://github.com/ai-yasser/rehanteamproject/releases/download/v1.0.0/SafeGuard-rehanteamproject-v1.0.0.apk) (also saved locally at `SafeGuard-rehanteamproject-v1.0.0.apk`, gitignored)
 - **FYP Presentation & Viva Defense Guide (`8 pages`)**: [Download `SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`](https://github.com/ai-yasser/rehanteamproject/releases/download/v1.0.0/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf) (`docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`)
+- **80-Page FYP Comprehensive Monograph Book (`80 pages`)**: [Download `SafeGuard_FYP_Comprehensive_Monograph_Book.pdf`](https://github.com/ai-yasser/rehanteamproject/releases/download/v1.0.0/SafeGuard_FYP_Comprehensive_Monograph_Book.pdf) (`docs/SafeGuard_FYP_Comprehensive_Monograph_Book.pdf`)
