@@ -1,0 +1,12 @@
+# Keep EAS Build archive minimal (<1 MB) — exclude non-mobile directories and source deck
+backend/
+admin-web/
+database/
+docs/
+SafeGuard_Technical_Architecture 2.pptx
+**/node_modules/
+frontend/dist/
+frontend/android/
+frontend/.expo/
+.git/
+*.log
