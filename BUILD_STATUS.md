@@ -80,8 +80,8 @@
 | Web Admin Production Build | `cd admin-web && npm run build` | **PASS** (`1660` modules, `2.81 s`) |
 | Mobile TypeScript & Android Bundle | `cd frontend && npm run typecheck && npx expo export --platform android` | **PASS** (`854` modules, `2.46 MB` `.hbc`) |
 | Web Admin Browser E2E | `http://localhost:5173/` (Single Passcode + 2FA QR + Map) | **PASS** (`0` HTTP errors) |
-| Live Android Emulator (`Pixel_8_API_34`) | Expo Go via `adb reverse` (Onboarding, Auth v2, SOS Sonar, Profile Security, Maps, Hazards, Community) | **PASS** |
-| Presentation & Defense PDF | `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf` | **PASS** (8 pages, `223 KB`) |
+| Live Android Emulator (`Pixel_8_API_34`) | Expo Go + Standalone Release `.apk` (`com.safeguard.womenssafety` -> live Render + Atlas `Cluster0`) | **PASS** (Onboarding, Auth, SOS Sonar, Helplines verified) |
+| Presentation & Defense PDF | `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf` | **PASS** (8 pages, `233 KB`) |
 
 ---
 
@@ -94,15 +94,9 @@
 | **Backend + Socket.IO (Render)** | `https://rehanteamproject-api.onrender.com` ([Health](https://rehanteamproject-api.onrender.com/api/health)) | **Live** (verified `/api/health`, admin login, analytics, `$near`) |
 | **Web Admin Console (Cloudflare Pages)** | `https://rehanteamproject.pages.dev` | **Live** (`HTTP/2 200` on Cloudflare CDN) |
 | **Cloudinary Media Storage** | Configured on Render (`CLOUDINARY_*` env vars) | **Active** |
+| **Expo EAS Android Build** | [Build `be1b332f-7dad-49b1-81ac-9620982c307d`](https://expo.dev/accounts/muhammadyass3rs-expo/projects/rehanteamproject/builds/be1b332f-7dad-49b1-81ac-9620982c307d) | **FINISHED** (Signed standalone `.apk`) |
+| **GitHub Release `v1.0.0` (Handover)** | `https://github.com/ai-yasser/rehanteamproject/releases/tag/v1.0.0` | **Published** (`.apk` + `.pdf` attached) |
 
-### Final Step: Build & Attach Standalone Android `.apk`
-1. Authenticate Expo EAS in a terminal and build the `.apk` (already pointed at `https://rehanteamproject-api.onrender.com` in `frontend/eas.json`):
-   ```bash
-   cd "/home/yasser/Music/SafeGuard Mobile App/frontend"
-   npx eas-cli login
-   npx eas-cli build -p android --profile preview
-   ```
-2. Download the generated `.apk` and upload it to Release `v1.0.0` alongside `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`:
-   ```bash
-   gh release upload v1.0.0 path/to/safeguard-rehanteamproject.apk
-   ```
+### Handover Artifacts
+- **Standalone Android APK (`73.6 MB`)**: [Download `SafeGuard-rehanteamproject-v1.0.0.apk`](https://github.com/ai-yasser/rehanteamproject/releases/download/v1.0.0/SafeGuard-rehanteamproject-v1.0.0.apk) (also saved locally at `SafeGuard-rehanteamproject-v1.0.0.apk`, gitignored)
+- **FYP Presentation & Viva Defense Guide (`8 pages`)**: [Download `SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`](https://github.com/ai-yasser/rehanteamproject/releases/download/v1.0.0/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf) (`docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`)
