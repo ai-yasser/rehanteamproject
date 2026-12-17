@@ -32,3 +32,5 @@ backend/coverage/
 .DS_Store
 Thumbs.db
 *.log
+*.apk
+
