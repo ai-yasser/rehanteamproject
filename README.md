@@ -2,6 +2,12 @@
 
 A full-stack personal safety ecosystem built on a **4-Tier Architecture** (React Native / Expo Android Mobile App, React + Leaflet Web Admin Console, Node.js + Express + Socket.IO Backend Hub, and MongoDB Atlas Database), engineered from `SafeGuard_Technical_Architecture 2.pptx`.
 
+## Live Deployments (`rehanteamproject`)
+
+- **Web Admin Console (Cloudflare Pages)**: `https://rehanteamproject.pages.dev`
+- **Backend API & Socket.IO Hub (Render)**: `https://rehanteamproject-api.onrender.com` ([Health](https://rehanteamproject-api.onrender.com/api/health))
+- **Repository**: `https://github.com/ai-yasser/rehanteamproject`
+
 ## Repository Structure
 
 ```

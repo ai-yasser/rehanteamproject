@@ -85,15 +85,24 @@
 
 ---
 
-## 5. Free Cloud Deployment & APK Handover Steps
+## 5. Live Production Deployments (`rehanteamproject`) & APK Handover
 
-1. **MongoDB Atlas M0**: Create free cluster -> add `MONGO_URI` to `backend/.env` -> run `cd backend && npm run seed`.
-2. **GitHub + Render**: Push repo to GitHub -> deploy `render.yaml` Blueprint on Render (set `MONGO_URI`, `ADMIN_PASSCODE`, `CORS_ORIGINS`, optional `CLOUDINARY_*` & `SMTP_*`).
-3. **Cloudflare Pages**: Connect repo (`admin-web/`, build `npm run build`, output `dist`, env `VITE_API_URL=https://<render-url>`).
-4. **Android APK (`Expo EAS`)**: Set `EXPO_PUBLIC_API_URL=https://<render-url>` in `frontend/.env`, then run:
+| Service | Live URL / Resource | Status |
+| :--- | :--- | :--- |
+| **GitHub Repository** | `https://github.com/ai-yasser/rehanteamproject` | **Live** (`main` branch) |
+| **MongoDB Atlas M0** | `Cluster0` (`AWS / ap-south-1`, `0.0.0.0/0` enabled) | **Live & Seeded** (8 Safe Places, 6 Helplines, 5 Tips, Demo & Admin accounts) |
+| **Backend + Socket.IO (Render)** | `https://rehanteamproject-api.onrender.com` ([Health](https://rehanteamproject-api.onrender.com/api/health)) | **Live** (verified `/api/health`, admin login, analytics, `$near`) |
+| **Web Admin Console (Cloudflare Pages)** | `https://rehanteamproject.pages.dev` | **Live** (`HTTP/2 200` on Cloudflare CDN) |
+| **Cloudinary Media Storage** | Configured on Render (`CLOUDINARY_*` env vars) | **Active** |
+
+### Final Step: Build & Attach Standalone Android `.apk`
+1. Authenticate Expo EAS in a terminal and build the `.apk` (already pointed at `https://rehanteamproject-api.onrender.com` in `frontend/eas.json`):
    ```bash
-   cd frontend
+   cd "/home/yasser/Music/SafeGuard Mobile App/frontend"
    npx eas-cli login
    npx eas-cli build -p android --profile preview
    ```
-   Download the `.apk` from the Expo build link and upload it alongside `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf` to GitHub Releases for Rehan's team and your portfolio.
+2. Download the generated `.apk` and upload it to Release `v1.0.0` alongside `docs/SafeGuard_FYP_Presentation_And_Defense_Guide.pdf`:
+   ```bash
+   gh release upload v1.0.0 path/to/safeguard-rehanteamproject.apk
+   ```

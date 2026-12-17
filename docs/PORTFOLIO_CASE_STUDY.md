@@ -3,6 +3,9 @@
 - **Role**: Lead Full-Stack Developer
 - **Stack**: React Native (Expo, TypeScript), React + Vite + Tailwind + Leaflet, Node.js + Express + Socket.IO, MongoDB Atlas (`2dsphere` GeoJSON), AES-256-GCM, Render, Cloudflare Pages, Cloudinary
 - **Target Platforms**: Android Mobile App + Real-Time Web Operations Console
+- **Live Admin Console**: `https://rehanteamproject.pages.dev`
+- **Live API Health**: `https://rehanteamproject-api.onrender.com/api/health`
+- **Repository**: `https://github.com/ai-yasser/rehanteamproject`
 
 ---
 
